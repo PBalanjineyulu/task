@@ -1,70 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>REGISTRATION FORM</title>
+
+    <style>
+        body {
+            background-image: url("https://azmind.com/demo/bootstrap-registration-forms/form-1/assets/img/backgrounds/1@2x.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            height: 100vh;
+            margin: 0;
+            
+            display: flex;
+        }
+
+        .container {
+            position: relative;
+            background-color: white;
+            width: 30%;
+            padding: 1% 3% 3% 3%;
+            margin: auto;
+            margin-top: 40px;
+            border-radius: 6px;
+            max-width: 400px;
+        }
+
+        a {
+            color: black;
+            font-weight: bold;
+        }
+
+        .container h1,
+        .login_redirect {
+            margin-top: 10px;
+            margin-bottom: 10px;
+            text-align: center;
+            font-family: sans-serif;
+        }
+
+        .login {
+            font-family: sans-serif;
+            margin-bottom: 10px;
+        }
+
+        .login input,
+        .gender select {
+            padding: 8px;
+            width: 100%;
+            border: 1px solid rgba(0,0,0,0.3);
+            font-size: 13px;
+            box-sizing: border-box;
+        }
+        .login_redirect {
+    margin-top: 25px;   
+    text-align: center;
+    font-family: sans-serif;
+}
+
+        .gender {
+            font-family: sans-serif;
+            margin-bottom: 9px;
+        }
+
+        .education {
+            margin-top: 10px;
+            margin-bottom: 10px;
+            font-family: sans-serif;
+        }
+
+        .education label {
+            margin-right: 15px;
+        }
+
+        .login_file {
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .btn-grad {
+            background-image: linear-gradient(to right, #1A2980 0%, #26D0CE 51%, #1A2980 100%);
+            width: 100%;
+            margin-top: 20px;
+            margin-bottom: 15px;
+            padding: 15px;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-grad:hover {
+            background-position: right center;
+        }
+    </style>
 </head>
 
 <body>
-    <h2 align="center"><b>welcome to register page</b></h2>
-    <form action="./login.html">
-    <p>
-        <input type="name" placeholder=" Enter name" name="register" required>
-    </p>
-    <p>
+
+<form class="container" action="./login.html">
+    <h1>REGISTRATION FORM</h1>
+
+    <div class="login">
+        <input type="text" placeholder="Enter Name" name="register" required>
+    </div>
+
+    <div class="login">
         <input type="email" placeholder="Enter Email" name="email" required>
-    </p>
-    <p>
+    </div>
+
+    <div class="login">
         <input type="password" placeholder="Enter Password" name="password" required>
-    </p>
-    <p>
+    </div>
 
-        <input type="password" placeholder="confirm password" name="password" required>
+    <div class="login">
+        <input type="password" placeholder="Confirm Password" name="confirm_password" required>
+    </div>
 
-    </p>
-    <p>
-        <input type="number" placeholder="Enter number" name="number" required>
-    </p>
-     <p>
+    <div class="login">
+        <input type="number" placeholder="Enter Number" name="number" required>
+    </div>
 
-        <input type="date">
-    </p>
-    <p>
-        <input type="radio" name="gender" value="male">MALE
+    <div class="login">
+        <input type="date" name="dob">
+    </div>
 
-        <input type="radio" name="gender" value="female">FEMALE
-    </p>
-    <p>
-       <input type="checkbox" />10th
-            <input type="checkbox" />Inter
-            <input type="checkbox"/>Dioplma
-            <input type="checkbox">Btech
+<div class="gender">
+    <label>Gender</label><br><br>
+    <select name="gender" required>
+        <option value="" disabled selected>Please select gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+    </select>
+</div>
 
-    </p>
-    <p>
-        <input type="file" name="profile photo">
+<div class="education">
+    <p>Education</p>
+    <label><input type="checkbox" name="education" value="10th"> 10th</label>
+    <label><input type="checkbox" name="education" value="inter"> Inter</label>
+    <label><input type="checkbox" name="education" value="diploma"> Diploma</label>
+    <label><input type="checkbox" name="education" value="btech"> BTech</label>
+</div>  
 
-    </p>
-   
-    <button>register</button>
-    </form>
+    <div class="login_file">
+        <input type="file" name="profile_photo">
+    </div>
 
+    <div class="login_check">
+        <input type="checkbox" id="terms" required>
+        <label for="terms">
+            I agree all statements in
+            <a href="#">Terms of service</a>
+        </label>
+    </div>
 
+    <button type="submit" class="btn-grad">REGISTER</button>
 
+    <div class="login_redirect">
+        Have already an account? <a href="./login.html">Login Here</a>
+    </div>
 
-
-
-
-
-
-
-
-
-
-
+</form>
 
 </body>
-
 </html>

@@ -5,41 +5,110 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login Page</title>
+
+    <style>
+        body{
+            background-image: url(https://img.freepik.com/premium-vector/dark-blue-vector-pattern-with-spheres_6869-1190.jpg?semt=ais_hybrid&w=740&q=80);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+                display:flex;
+
+            
+            min-height: 100vh;
+            margin: 0px;
+            
+        }
+        .container{
+            background-color:white;
+            width:20%;
+            /* text-align: center; */
+            padding:1% 4% ;
+            margin: auto;
+            margin-top: 10%;
+            border-radius: 10px;
+        }
+        .container h2{
+            font-family: sans-serif;
+            text-align: center;
+        }
+        .login_page,.submit_btn,.forget_btn,.register_btn{
+            margin-bottom: 20px;
+        }
+        .login_page input{
+            padding: 20px;
+            width:90%;
+            border-color: rgba(0,0,0,0.3);
+
+        }
+       .btn-grad {
+  background-image: linear-gradient(to right, #77A1D3 0%, #79CBCA 51%, #77A1D3 100%);
+}
+
+.btn-grad {
+  margin-bottom: 8%;
+  padding: 15px 45px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 20px #eee;
+  border-radius: 10px;
+  display: block;
+  outline: none;
+  border: none;
+  
+  width: 100%;
+  cursor: pointer;
+}
+
+.btn-grad:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+ .register-ink {
+            color: #007bff;
+            text-decoration: none;
+            margin: 5px;
+        }
+        .forget-link{
+             color: #007bff;
+            text-decoration: none;
+            margin:10px;
+
+        }
+      
+        
+    </style>
 </head>
 
 <body>
 
-    <center>
+    <form action="./project.html" class="container">
+        <h2>LOGIN PAGE</h2>
 
-        <h2><b>Welcome to Login Page</b></h2>
+        <div class="login_page">
+            <input type="email" placeholder="Enter your email" required>
+        </div>
 
-        <form action="./project.html">
+        <div class="login_page">
+            <input type="password" placeholder="Enter your password" required>
+        </div>
 
-            <p>
-                <input type="email" placeholder="Enter your email" required>
-            </p>
+      
+            <button class="btn-grad">Login</button>
+      
 
-            <p>
-                <input type="password" placeholder="Enter your password" required>
-            </p>
-
-            <p>
-                <button type="submit">Login</button>
-            </p>
-
-        </form>
-
-        <p>
-            <button>Forgot Password</button>
-        </p>
-
-        <p>Don't have an account?</p>
-
-        <a href="./index.html">
-            <button>Register</button>
-        </a>
-
-    </center>
+            
+ <div class="form-footer">
+                <a href="./forgot.html" class="forgot-link">Forgot Password?</a>
+                <br><br>
+                Don't have an account? <a href="./index.html" class="register-link">Register here</a>
+            </div>
+      
+    </form>
 
 </body>
 
